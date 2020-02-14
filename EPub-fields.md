@@ -1,4 +1,5 @@
-```title
+```
+title
 author(s)
 series
 
@@ -16,4 +17,5 @@ languages
 
 description
 
-cover```
+cover
+```
