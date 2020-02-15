@@ -19,5 +19,5 @@ languages
 
 description
 
-cover
+cover (image)
 ```
