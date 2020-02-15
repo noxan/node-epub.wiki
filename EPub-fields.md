@@ -6,7 +6,7 @@ series
 rating
 tags
 
-ids (isbn, amazon)
+ids (isbn, asin = Amazon Standard Identification Number)
 
 size
 
