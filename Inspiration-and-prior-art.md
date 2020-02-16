@@ -1,0 +1,1 @@
+* https://github.com/Frully/epub-modify
